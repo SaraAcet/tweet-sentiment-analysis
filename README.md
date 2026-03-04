@@ -81,6 +81,25 @@ https://github.com/SaraAcet
 
 
 
+---
+
+## Notlar / Gelecek Geliştirmeler
+
+Projenin ilerleyen sürümlerinde yapılabilecek geliştirmeler:
+
+- Daha iyi metin analizi için **LSTM veya BERT gibi derin öğrenme modelleri** kullanmak
+- Makine öğrenmesi modelleri için **hiperparametre optimizasyonu yapmak**
+- Tek bir train-test split yerine **cross-validation kullanmak**
+- Daha gelişmiş **metin ön işleme (NLP) teknikleri** uygulamak
+- Tweet duygu analizini test edebileceğimiz **basit bir web arayüzü eklemek**
+
+
+
+
+
+
+
+
 
 
 
@@ -142,3 +161,18 @@ Sara Acet
 Software Engineering Student  
 
 GitHub: https://github.com/SaraAcet
+
+
+
+
+---
+
+## Notes / Improvements
+
+Possible improvements for future versions of this project:
+
+- Use **deep learning models (LSTM / BERT)** for better text understanding
+- Apply **hyperparameter tuning** for machine learning models
+- Use **cross-validation** instead of a single train-test split
+- Improve text preprocessing with advanced NLP techniques
+- Add a **web interface** to test tweet sentiment interactively
